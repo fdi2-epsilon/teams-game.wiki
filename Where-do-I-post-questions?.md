@@ -8,17 +8,16 @@
 4. To the right of the page, add the `question` label to the question;
 5. Submit the issue (question).
 
-You have just posted a new question, now you just have to wait for someone to answer you.  
+> #### Celebrate!
+> You have just posted a new question, now you just have to wait for someone to answer you.
 > [Here][qexample] you can look at an example of a question.
-
-***
 
 ### Contributing
 *Aha! I have just noticed that the question tag was already there! - Luca Z.*
 
-You can also answer to questions given by others, you only need to go to the [issues] page and filter type in the search box `` to filter issues with the question tag.
+You can also answer to questions given by others, you only need to go to the [issues] page and filter type in the search box `is:open is:issue label:question` to filter open issues with the question tag.
 
 
 [issues]:https://github.com/fdi2-epsilon/teams-game/issues
 [New Issue]:https://github.com/fdi2-epsilon/teams-game/issues/new
-[qexample]:https://github.com
+[qexample]:https://github.com/fdi2-epsilon/teams-game/issues/1
