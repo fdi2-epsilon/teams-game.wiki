@@ -4,16 +4,6 @@ Since we are actually doing this, better keep things in order and well explained
 ### Our objective
 The goal is to build a multiplatform puzzle game that runs both on Desktop computers (JVM) and on Android phones.
 
-### Navigation
-- Team roles
-- Sprint targets
-- Where to post questions
-- Workflow
-  - Using Git
-  - Using Subversion
-- Tools
-  - Gradle
-  - travis.ci
-  - waffle.io
-- Libraries
-  - *actually we aren't using any*
+#### Messages
+> - **2015/03/18, _Luca Zanussi_**<br>
+>     21 March is my birthday, and so I remember everybody to bring me the usual (and appropriate) amount of shallow presents to help me feel important and avoid falling into depression.
