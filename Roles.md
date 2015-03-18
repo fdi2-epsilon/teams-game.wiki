@@ -1,4 +1,3 @@
-# Roles
 Directly from the [lab rules draft v0.01][proj_rules], here we have the list of assignable tasks inside the project.
 
 **Roles in bold are primary roles**, which are optional for a developer to be assigned to, but required inside the whole team.  
@@ -22,11 +21,12 @@ The first 3 primary and first 3 secondary roles are required to be filled in by 
 [[Documentation|Roles#documentation]] | [Vittorio Ferrari]
 [[Licenses|Roles#licenses]] | [Vittorio Ferrari]
 [[Web interface|Roles#web-interface]] | [Luca Zanussi]
-[[Mobile platforms|Roles#mobile-platforms]] | [Marco Villagomez], Frank... sorry but can't remember :smiley:
+[[Mobile platforms|Roles#mobile-platforms]] | [Marco Villagomez], Frank... sorry, can't remember :smiley:
 [[Database ref.|Roles#database-ref]] | [Luca DeFilippi], [Vittorio Ferrari]
 
 **The following roles are defined in the [draft][proj_rules] but not applicable in this scope:**
-- Open Source refactoring and integration (primary)
+- Open Source refactoring and integration (primary)  
+  <sup>Responsabile dell'Integrazione, e del Refactoring, di eventuale Software Open Source</sup>
 <br><br>
 
 > _Roles are not settled in any way, to propose changes or to add or remove yourself in a role, take a look at [[Where do I post questions?|Where-do-I-post-questions?]], send us an email or change the page yourself._
@@ -48,21 +48,70 @@ The first 3 primary and first 3 secondary roles are required to be filled in by 
 Here we have a list of all the available roles, describing ~~in detail~~ what is expected for you to do.
 
 #### Components analyst
+<sup><i>Described as: "Analista dei Componenti"</i></sup><br>
+_This section was intentionally left blank._
+
 #### Standards and Design Patterns
+<sup><i>Described as: "Responsabile degli Standard e dei Design Pattern"</i></sup><br>
+_This section was intentionally left blank._
+
 #### Unit and System testing
+<sup><i>Described as: "Responsabile delle procedure di Testing automatico dei Componenti"</i></sup><br>
+_This section was intentionally left blank._
+
 #### Network protocols
+<sup><i>Described as: "Responsabile del codice Sorgente per la Gestione dei Protocolli di Rete"</i></sup><br>
+_This section was intentionally left blank._
+
 #### Software libraries
+<sup><i>Described as: "Responsabile della Gestione di Specifiche (e contestuali) librerie Software"</i></sup><br>
+_This section was intentionally left blank._
+
 #### Integration tools
+<sup><i>Described as: "Responsabile dei Tool integrativi"</i></sup><br>
+_This section was intentionally left blank._
+
 #### Server side functionalities
+<sup><i>Described as: "Responsabile della codifica delle funzionalità lato Server"</i></sup><br>
+_This section was intentionally left blank._
+
 #### Native code ref.
-##### *JavaScript ref.*
+<sup><i>Described as: "Responsabile della codifica JNI e/o Cpp"</i></sup><br>
+_This section was intentionally left blank._
+
+#### JavaScript ref.
+<sup><i>Described as: "Responsabile della codifica in linguaggio Javascript"</i></sup><br>
+_This section was intentionally left blank._
+
 ##### *User Stories & UML*
+<sup><i>Described as: "Responsabile Storie Utente e Diagrammi Casi D'Uso e Sequenza"</i></sup><br>
+_This section was intentionally left blank._
+
 ##### *Repository & Team Services*
+<sup><i>Described as: "Responsabile del Repository SVN e del suo utilizzo"</i></sup><br>
+<sup><i>Described as: "Responsabile della Gestione del Server"</i></sup><br>
+_This section was intentionally left blank._
+
 ##### *Documentation*
+<sup><i>Described as: "Responsabile della documentazione Javadoc"</i></sup><br>
+_This section was intentionally left blank._
+
 ##### *Licenses*
+<sup><i>Described as: "Responsabile delle Licenze Software (per progetti in cui abbia senso)"</i></sup><br>
+_This section was intentionally left blank._
+
 ##### *Web interface*
+<sup><i>Described as: "Responsabile Stili e Contenuti Web"</i></sup><br>
+_This section was intentionally left blank._
+
 ##### *Mobile platforms*
+<sup><i>Described as: "Responsabile Stili e Contenuti dei Layout Android o delle App Java"</i></sup><br>
+_This section was intentionally left blank_
+
 ##### *Database ref.*
+<sup><i>Described as: "Responsabile dei dati (o delle Basi di Dati) lato Server"</i></sup><br>
+_This section was intentionally left blank._
+
 
 [proj_rules]:https://docs.google.com/a/unipv.it/file/d/0B-JtK9bX61p1TFVkaWNzaVc5ejA
 [prof]:http://www.shadowframework.com/
