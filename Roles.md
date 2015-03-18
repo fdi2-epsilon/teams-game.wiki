@@ -87,42 +87,45 @@ See also: [[Web interface|Roles#web-interface]]
 
 ##### *User Stories & UML*
 <sup><i>Described as: "Responsabile Storie Utente e Diagrammi Casi D'Uso e Sequenza"</i></sup><br>
-User Stories describe what the final user (or stakeholder) should be able to do (remember cit. at the beginning of this section) with our software. It's the role of the team to make that happen.  
-User stories need to be simple and short yet descriptive. Use Case diagrams are the graphic version of that.  
-You may also do sketches of user interfaces, for that, let me suggest you [Balsamiq Mockups](http://balsamiq.com/products/mockups/).
+User Stories describe what the final user (or stakeholder) should be able to do (remember cit. at the beginning of this section) with our software. It's the role of the team to make that happen. User stories need to be simple and short yet descriptive, while Use Case diagrams are the graphic version of that.  
+You may also do sketches of user interfaces; for that, let me suggest you [Balsamiq Mockups].
 
 ##### *Repository & Team Services*
 <sup><i>Described as: "Responsabile del Repository SVN e del suo utilizzo; Responsabile della Gestione del Server"</i></sup><br>
-Management of GitHub, Travis, Waffle and so on...
+Management of [GitHub], [Travis], [Waffle] and so on...
 
 ##### *Documentation*
 <sup><i>Described as: "Responsabile della documentazione Javadoc"</i></sup><br>
-WHY U NO PUT ONLY DOC IN INTERFACES? Documenting complex algorithms can also be useful. Remember that implementations inherit documentation of their interfaces and you can write HTML in JavaDoc, but I would not recommend it.
+Y U NO PUT ONLY DOC IN INTERFACES? Documenting complex algorithms can also be useful. Remember that implementations inherit documentation of their interfaces and you can write HTML in JavaDoc, but I would not recommend it.
 
 ##### *Licenses*
 <sup><i>Described as: "Responsabile delle Licenze Software (per progetti in cui abbia senso)"</i></sup><br>
-_This section was intentionally left blank._
+The one who will make us end up in jail for non reading that _I Sue You!_ license. If I were him, I would apply the [WTFPL](http://www.wtfpl.net/) to our little project!
 
 ##### *Web interface*
 <sup><i>Described as: "Responsabile Stili e Contenuti Web"</i></sup><br>
-_This section was intentionally left blank._
+HTML5 + CSS3 + Reactive = Awesomeness
 See also: [[JavaScript ref.|Roles#javascript-ref]]
 
 ##### *Mobile platforms*
 <sup><i>Described as: "Responsabile Stili e Contenuti dei Layout Android o delle App Java"</i></sup><br>
-_This section was intentionally left blank_
+Android? Windows/iPhon<sub>(typo intentional)</sub>? MIPS? You should always lend little problems with little devices to these little people in order for them to handle these in the _littlest_ way possible!
 
 ##### *Database ref.*
 <sup><i>Described as: "Responsabile dei dati (o delle Basi di Dati) lato Server"</i></sup><br>
-_This section was intentionally left blank._
+The one who should stay at home and communicating with us via Skype with a pink filter on the camera.
 
 
 [proj_rules]:https://docs.google.com/a/unipv.it/file/d/0B-JtK9bX61p1TFVkaWNzaVc5ejA
 [prof]:http://www.shadowframework.com/
 [slf4j]:http://www.slf4j.org/
 [Slick]:http://slick.typesafe.com/
+[GitHub]:https://github.com
 [Gradle]:http://gradle.org/
 [Travis]:https://travis-ci.org
+[Balsamiq Mockups]:http://balsamiq.com/products/mockups/
+[Waffle]:https://waffle.io
+
 [Luca DeFilippi]:https://github.com/lucad93
 [Luca Zanussi]:https://github.com/lczx
 [Marco Villagomez]:https://github.com/donmarcolino
