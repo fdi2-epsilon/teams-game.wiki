@@ -9,7 +9,7 @@ The first 3 primary and first 3 secondary roles are required to be filled in by 
 :----:| -----------
 **[[Components analyst|Roles#components-analyst]]** | _Unassigned_
 **[[Standards and DPs|Roles#standards-and-design-patterns]]** | _Unassigned_
-**[[Testing|Roles#unit-and-system-testing]]** | _Unassigned_
+**[[Software testing|Roles#software-testing]]** | _Unassigned_
 **[[Network protocols|Roles#network-protocols]]** | [Luca DeFilippi]
 **[[Software libraries|Roles#software-libraries]]** | [Luca Zanussi]
 **[[Integration tools|Roles#integration-tools]]** | [Luca Zanussi]
@@ -55,9 +55,9 @@ _This section was intentionally left blank._
 <sup><i>Described as: "Responsabile degli Standard e dei Design Pattern"</i></sup><br>
 _This section was intentionally left blank._
 
-#### Unit and System testing
+#### Software testing
 <sup><i>Described as: "Responsabile delle procedure di Testing automatico dei Componenti"</i></sup><br>
-_This section was intentionally left blank._
+Unit, integration and system testing
 
 #### Network protocols
 <sup><i>Described as: "Responsabile del codice Sorgente per la Gestione dei Protocolli di Rete"</i></sup><br>
@@ -65,11 +65,11 @@ _This section was intentionally left blank._
 
 #### Software libraries
 <sup><i>Described as: "Responsabile della Gestione di Specifiche (e contestuali) librerie Software"</i></sup><br>
-_This section was intentionally left blank._
+Should be able to retrieve software libraries useful for the project, for example [slf4j] or [Slick], learn their usage and manage them. She/He should also be able to teach the rest of the team on how to use these libraries.
 
 #### Integration tools
 <sup><i>Described as: "Responsabile dei Tool integrativi"</i></sup><br>
-_This section was intentionally left blank._
+Finds, learns and builds additional software and services that may make the team happy. [Gradle] may automate your builds and tests, [Travis]' Continuous Integration run them automatically, and you may also make some additional little tools for, as an example, interact with a specific file format.
 
 #### Server side functionalities
 <sup><i>Described as: "Responsabile della codifica delle funzionalità lato Server"</i></sup><br>
@@ -88,8 +88,7 @@ _This section was intentionally left blank._
 _This section was intentionally left blank._
 
 ##### *Repository & Team Services*
-<sup><i>Described as: "Responsabile del Repository SVN e del suo utilizzo"</i></sup><br>
-<sup><i>Described as: "Responsabile della Gestione del Server"</i></sup><br>
+<sup><i>Described as: "Responsabile del Repository SVN e del suo utilizzo; Responsabile della Gestione del Server"</i></sup><br>
 _This section was intentionally left blank._
 
 ##### *Documentation*
@@ -115,6 +114,10 @@ _This section was intentionally left blank._
 
 [proj_rules]:https://docs.google.com/a/unipv.it/file/d/0B-JtK9bX61p1TFVkaWNzaVc5ejA
 [prof]:http://www.shadowframework.com/
+[slf4j]:http://www.slf4j.org/
+[Slick]:http://slick.typesafe.com/
+[Gradle]:http://gradle.org/
+[Travis]:https://travis-ci.org
 [Luca DeFilippi]:https://github.com/lucad93
 [Luca Zanussi]:https://github.com/lczx
 [Marco Villagomez]:https://github.com/donmarcolino
