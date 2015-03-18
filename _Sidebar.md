@@ -1,0 +1,13 @@
+### Navigation
+- Team roles
+- Sprint targets
+- Where to post questions
+- Workflow
+  - Using Git
+  - Using Subversion
+- Tools
+  - Gradle
+  - travis.ci
+  - waffle.io
+- Libraries
+  - *actually we aren't using any*
