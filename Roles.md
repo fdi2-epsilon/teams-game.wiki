@@ -18,7 +18,7 @@ The first 3 primary and first 3 secondary roles are required to be filled in by 
 User Stories | [Luca DeFilippi]
 Repository & Team Services | [Luca Zanussi], *[Luca DeFilippi]*
 Documentation | [Belphegor]
-Licenses |
+Licenses | [Belphegor]
 Web interface | [Luca Zanussi]
 Mobile platforms | [Marco Villagomez]
 Database | [Luca DeFilippi], [Belphegor]
