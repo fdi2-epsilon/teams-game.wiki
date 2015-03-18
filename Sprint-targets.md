@@ -1,9 +1,9 @@
 _Sprints_ are described by our [stakeholder][prof] as a 20-hours unit of work for students while developing a project in team.
 
 ### Sprint #1
-- Take coffee
-- Bake bread
-- Write Sprint #1 description
+- [x] Take coffee
+- [x] Bake bread
+- [ ] Write Sprint #1 description
 
 ***
 
