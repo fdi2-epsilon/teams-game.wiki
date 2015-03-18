@@ -8,22 +8,22 @@ The first 3 primary and first 3 secondary roles are required to be filled in by 
 
  Role | Assignee(s)
 :----:| -----------
-**Components analyst** | 
-**Standards and DPs** |
-**Unit Testing** |
-**Network protocols** | [Luca DeFilippi]
-**Software libraries** | [Luca Zanussi]
-**Integration tools** | [Luca Zanussi]
-**Server side functionalities** |
-**Native code (JNI/C++) ref.** | [Luca DeFilippi], [Luca Zanussi]
-**JavaScript ref.** | [Luca Zanussi]
-User Stories & UML | [Luca DeFilippi]
-Repository & Team Services | [Luca DeFilippi], [Luca Zanussi]
-Documentation | [Vittorio Ferrari]
-Licenses | [Vittorio Ferrari]
-Web interface | [Luca Zanussi]
-Mobile platforms | [Marco Villagomez], Frank... sorry but I can't remember :smiley:
-Database ref. | [Luca DeFilippi], [Vittorio Ferrari]
+**[[Components analyst|Roles#components-analyst]]** | _Unassigned_
+**[[Standards and DPs|Roles#standards-and-design-patterns]]** | _Unassigned_
+**[[Testing|Roles#unit-and-system-testing]]** | _Unassigned_
+**[[Network protocols|Roles#network-protocols]]** | [Luca DeFilippi]
+**[[Software libraries|Roles#software-libraries]]** | [Luca Zanussi]
+**[[Integration tools|Roles#integration-tools]]** | [Luca Zanussi]
+**[[Server side functionalities|Roles#server-side-functionalities]]** | _Unassigned_
+**[[Native code (JNI/C++) ref.|Roles#native-code-ref]]** | [Luca DeFilippi], [Luca Zanussi]
+**[[JavaScript ref.|Roles#javascript-ref]]** | [Luca Zanussi]
+[[User Stories & UML|Roles#user-stories--uml]] | [Luca DeFilippi]
+[[Repository & Team Services|Roles#repository--team-services]] | [Luca DeFilippi], [Luca Zanussi]
+[[Documentation|Roles#documentation]] | [Vittorio Ferrari]
+[[Licenses|Roles#licenses]] | [Vittorio Ferrari]
+[[Web interface|Roles#web-interface]] | [Luca Zanussi]
+[[Mobile platforms|Roles#mobile-platforms]] | [Marco Villagomez], Frank... sorry but can't remember :smiley:
+[[Database ref.|Roles#database-ref]] | [Luca DeFilippi], [Vittorio Ferrari]
 
 **The following roles are defined in the [draft][proj_rules] but not applicable in this scope:**
 - Open Source refactoring and integration (primary)
@@ -49,7 +49,7 @@ Here we have a list of all the available roles, describing ~~in detail~~ what is
 
 #### Components analyst
 #### Standards and Design Patterns
-#### Unit Testing
+#### Unit and System testing
 #### Network protocols
 #### Software libraries
 #### Integration tools
