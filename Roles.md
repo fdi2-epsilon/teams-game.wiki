@@ -23,7 +23,7 @@ Web interface | Luca Zanussi
 Mobile platforms | Marco
 Database | Luca DeFilippi, Vittorio Ferrari
 
-Roles are not settled in any way, to propose changes or to add or remove yourself in a role,
+Roles are not settled in any way, to propose changes or to add or remove yourself in a role, take a look at [[Where do I post questions?|Where-do-I-post-questions?]], send us an email or change the page yourself.
 
 ## Points?
 **Each student** can get as much as 19 points from the [on-site customer][prof]:
