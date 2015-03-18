@@ -49,19 +49,20 @@ Here we have a list of all the available roles, describing ~~in detail~~ what is
 
 #### Components analyst
 <sup><i>Described as: "Analista dei Componenti"</i></sup><br>
-_This section was intentionally left blank._
+Has this something to do with loose coupling and high cohesion?
 
 #### Standards and Design Patterns
 <sup><i>Described as: "Responsabile degli Standard e dei Design Pattern"</i></sup><br>
-_This section was intentionally left blank._
+Checks code quality by suggesting and applying different design patterns.
 
 #### Software testing
 <sup><i>Described as: "Responsabile delle procedure di Testing automatico dei Componenti"</i></sup><br>
-Unit, integration and system testing
+Increases code coverage by creating and deploying unit, integration and system tests.
 
 #### Network protocols
 <sup><i>Described as: "Responsabile del codice Sorgente per la Gestione dei Protocolli di Rete"</i></sup><br>
-_This section was intentionally left blank._
+Defines specifications and code for network interfaces, deciding how to transfer data on the cable.  
+Let me suggest a RESTful APIs with JSON data over HTTP, AJAX requests from the web side.
 
 #### Software libraries
 <sup><i>Described as: "Responsabile della Gestione di Specifiche (e contestuali) librerie Software"</i></sup><br>
@@ -77,23 +78,26 @@ _This section was intentionally left blank._
 
 #### Native code ref.
 <sup><i>Described as: "Responsabile della codifica JNI e/o Cpp"</i></sup><br>
-_This section was intentionally left blank._
+_The Hacker_ lives in the wild and must be tamed in order to respect the Java (JW) Language conventions. In its natural state, it regularly expresses himself in x86 Assembly or C++ Metaprogramming.
 
 #### JavaScript ref.
 <sup><i>Described as: "Responsabile della codifica in linguaggio Javascript"</i></sup><br>
-_This section was intentionally left blank._
+Referred to as _The Geek_, _Bad Coder_ or _Nerd_ when talking about JavaScript.  
+See also: [[Web interface|Roles#web-interface]]
 
 ##### *User Stories & UML*
 <sup><i>Described as: "Responsabile Storie Utente e Diagrammi Casi D'Uso e Sequenza"</i></sup><br>
-_This section was intentionally left blank._
+User Stories describe what the final user (or stakeholder) should be able to do (remember cit. at the beginning of this section) with our software. It's the role of the team to make that happen.  
+User stories need to be simple and short yet descriptive. Use Case diagrams are the graphic version of that.  
+You may also do sketches of user interfaces, for that, let me suggest you [Balsamiq Mockups](http://balsamiq.com/products/mockups/).
 
 ##### *Repository & Team Services*
 <sup><i>Described as: "Responsabile del Repository SVN e del suo utilizzo; Responsabile della Gestione del Server"</i></sup><br>
-_This section was intentionally left blank._
+Management of GitHub, Travis, Waffle and so on...
 
 ##### *Documentation*
 <sup><i>Described as: "Responsabile della documentazione Javadoc"</i></sup><br>
-_This section was intentionally left blank._
+WHY U NO PUT ONLY DOC IN INTERFACES? Documenting complex algorithms can also be useful. Remember that implementations inherit documentation of their interfaces and you can write HTML in JavaDoc, but I would not recommend it.
 
 ##### *Licenses*
 <sup><i>Described as: "Responsabile delle Licenze Software (per progetti in cui abbia senso)"</i></sup><br>
@@ -102,6 +106,7 @@ _This section was intentionally left blank._
 ##### *Web interface*
 <sup><i>Described as: "Responsabile Stili e Contenuti Web"</i></sup><br>
 _This section was intentionally left blank._
+See also: [[JavaScript ref.|Roles#javascript-ref]]
 
 ##### *Mobile platforms*
 <sup><i>Described as: "Responsabile Stili e Contenuti dei Layout Android o delle App Java"</i></sup><br>
