@@ -1,7 +1,8 @@
 ### Navigation
-- Team roles
-- Sprint targets
-- Where to post questions
+Home
+- [[Team roles|Roles]]
+- [[Sprint targets|Sprint-targets]]
+- [[Where to post questions|Where-do-I-post-questions%3F]]
 - Workflow
   - Using Git
   - Using Subversion
@@ -10,4 +11,4 @@
   - travis.ci
   - waffle.io
 - Libraries
-  - *actually we aren't using any*
+  - *actually, none*
