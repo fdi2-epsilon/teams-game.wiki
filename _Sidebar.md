@@ -2,7 +2,7 @@
 - **[[Home|]]**
 - [[Team roles|Roles]]
 - [[Sprint targets|Sprint-targets]]
-- [[Where di I questions?|Where-do-I-post-questions?]]
+- [[Where do I questions?|Where-do-I-post-questions?]]
 - Workflow
   - Using Git
   - Using Subversion
