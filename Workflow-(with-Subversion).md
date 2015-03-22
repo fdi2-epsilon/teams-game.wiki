@@ -39,7 +39,7 @@ Updated to revision 1.
 Get an empty checkout of the `branches` directory, this is where all the non-`HEAD` branches live, and where you'll be making your new feature branch.
 
 ```
-$svn up --depth empty branches
+$ svn up --depth empty branches
 Updated to revision 1.
 ```
 
@@ -52,6 +52,51 @@ Doing so you won't alter the main branch (`trunk` in SVN), which *should* always
 
 Try to embed related issues IDs in your branch name (like `123-fix-bug` or `bug-fix#123`) to allow tools such as [Waffle.io](https://waffle.io) to automatically give issues the "In Progress" status; look at here for more infos: <https://github.com/waffleio/waffle.io/wiki/FAQs#branch-moving>
 
+So... be sure that `trunk` is up to date with `svn up trunk`, then `svn copy` its content to a subfolder of `branches` to create a new branch with the name of that folder.
+
+```
+$ svn up trunk
+At revision 1.
+$ svn copy trunk branches/bug-fix#123
+A         branches/bug-fix#123
+$ svn commit -m 'Added bug-fix#123 branch'
+Adding         branches/bug-fix#123
+
+Committed revision 2.
+```
+
+> You can also start writing your code after you made a branch without committing it.
+> This will keep the repository history clean, but other people and services won't see
+> your branch until you commit it.
+
+#### Do your changes
+Add features, fix bugs and make plenty of commits along the way.
+
+Here we change a file:
+
+```
+$ svn status
+M       something.txt
+$ svn commit -m 'Updated something.txt'
+Sending        bug-fix#123/something.txt
+Transmitting file data ...
+Committed revision 3.
+```
+
+And here we add something new:
+
+```
+$ svn status
+?       test
+$ svn add test
+A         test
+A         test/blabla.txt
+$ svn commit -m 'Added random files'
+Adding         bug-fix#123/test
+Adding         bug-fix#123/test/blabla.txt
+Transmitting file data .
+Committed revision 4.
+```
 
 #### Pushing changes
 *todo*
