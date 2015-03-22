@@ -8,7 +8,7 @@
   - [[Using Subversion|Workflow-(with-Subversion)]]
 - Tools
   - Gradle
-  - travis.ci
-  - waffle.io
+  - travis-ci
+  - Waffle.io
 - Libraries
   - *[actually, none](http://nonciclopedia.wikia.com/wiki/Niente)*
