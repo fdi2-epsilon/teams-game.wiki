@@ -4,11 +4,19 @@ Also, companies that offer team collaboration tools for commercial software sugg
 
 However, if you don't fully understand Distributed Version Control and often forget to push changes upstream, you may prefer to remain on Subversion.
 
-This guide is for Git users, if you prefer using Subversion, [[click me|Workflow-(with-Subversion)]]!
+> This guide is for Git users, if you prefer using Subversion, [[click me|Workflow-(with-Subversion)]]!
 
 [GitHub flow]:https://guides.github.com/introduction/flow/
 [migrating]:https://www.atlassian.com/git/tutorials/migrating-overview
 [SVN flow]:https://github.com/blog/1178-collaborating-on-github-with-subversion
 
 # Let's go!
+
+#### Start working on a feature / bugfix
 *todo*
+
+#### Pushing changes
+*todo*
+
+## Need help?
+*No problemo!* [[Take a look here|Where-do-I-post-questions?]] for info on how to post a question.
