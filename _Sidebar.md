@@ -4,8 +4,8 @@
 - [[Sprint targets|Sprint-targets]]
 - [[Where do I post questions?|Where-do-I-post-questions?]]
 - Workflow
-  - Using Git
-  - Using Subversion
+  - [[Using Git|Workflow-(with-Git)]]
+  - [[Using Subversion|Workflow-(with-Subversion)]]
 - Tools
   - Gradle
   - travis.ci
