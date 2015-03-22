@@ -6,7 +6,7 @@ However, if you don't fully understand Distributed Version Control and often for
 
 > This guide is for those who want to collaborate using Subversion, if you want to use Git instead, [[click me|Workflow-(with-Git)]]!
 
-*You can also check out [this guide][SVN flow] from GitHub about collaborating with SVN.*
+*You can also check out [this wonderful guide][SVN flow] from GitHub about collaborating with SVN.*
 
 [GitHub flow]:https://guides.github.com/introduction/flow/
 [migrating]:https://www.atlassian.com/git/tutorials/migrating-overview
@@ -16,7 +16,7 @@ However, if you don't fully understand Distributed Version Control and often for
 
 #### Checkout
 Start with an empty checkout of the repository, this allows you to later download only what you need.
-If you don't do so by omitting `-depth empty` everything will be checked out, including a bunch of unneeded branches made by others for themselves.
+If you don't do so by omitting `-depth empty` everything will be checked out, including a bunch of unnecessary branches made by others for their fixes.
 
 ```
 $ svn co --depth empty https://github.com/fdi2-epsilon/teams-game
@@ -65,7 +65,7 @@ Adding         branches/bug-fix#123
 Committed revision 2.
 ```
 
-> You can also start writing your code after you made a branch without committing it.
+> You can also start writing your own code after you made a branch without committing it.
 > This will keep the repository history clean, but other people and services won't see
 > your branch until you commit it.
 
@@ -101,9 +101,10 @@ Committed revision 4.
 #### Merging changes
 Once you have made your changes and committed them to your branch, you want them to merge into the `trunk` and delete your branch. The best way to do so is to make a Pull Request through the web interface.
 
-With a Pull Request, the team can review your changes, comment your code and allow them into the `trunk`, CI tools can also make automated builds to verify that the resulting merge will compile and pass tests.
+> With a Pull Request, the team can review your changes, comment your code and allow them into the `trunk`, CI tools can also make automated builds to verify that the resulting merge will compile and pass tests.
 
-To make a Pull request, do the following, as explained in the SVN flow document linked at the beginning:
+To make a Pull request, do the following, as better explained in the SVN flow guide linked at the beginning:
+
 1. From the web interface, browse to your topic branch and click on the Pull Request button to the right.
 2. Fill out the Pull Request with a description of changes in your branch.
 3. Discuss the changes with your team, you can also comment single lines inside commit changes and add more commits to the topic branch.
