@@ -98,8 +98,18 @@ Transmitting file data .
 Committed revision 4.
 ```
 
-#### Pushing changes
-*todo*
+#### Merging changes
+Once you have made your changes and committed them to your branch, you want them to merge into the `trunk` and delete your branch. The best way to do so is to make a Pull Request through the web interface.
+
+With a Pull Request, the team can review your changes, comment your code and allow them into the `trunk`, CI tools can also make automated builds to verify that the resulting merge will compile and pass tests.
+
+To make a Pull request, do the following, as explained in the SVN flow document linked at the beginning:
+1. From the web interface, browse to your topic branch and click on the Pull Request button to the right.
+2. Fill out the Pull Request with a description of changes in your branch.
+3. Discuss the changes with your team, you can also comment single lines inside commit changes and add more commits to the topic branch.
+4. Once everything is OK, merge your Pull Request and delete the topic branch from the web interface.
+
+Your changes will now be in the `master` (in Git / GitHub, `trunk` in SVN); use `svn update` to bring your checkout up to date!
 
 ## Need help?
 *No problemo!* [[Take a look here|Where-do-I-post-questions?]] for info on how to post a question.
