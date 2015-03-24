@@ -25,7 +25,7 @@ The first 3 primary and first 3 secondary roles are required to be filled in by 
 [[Database ref.|Roles#database-ref]] | [Luca DeFilippi], [Vittorio Ferrari]
 
 **The following roles are defined in the [draft][proj_rules] but not applicable in this scope:**
-- [[Open Source refactoring and integration|Roles#Open-Source-refactoring-and-integration]]
+- [[Open Source refactoring and integration|Roles#open-source-refactoring-and-integration]]
 <br><br>
 
 > _Roles are not settled in any way, to propose changes or to add or remove yourself in a role, take a look at [[Where do I post questions?|Where-do-I-post-questions?]], send us an email or change the page yourself._
