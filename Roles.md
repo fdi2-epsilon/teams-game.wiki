@@ -14,10 +14,10 @@ The first 3 primary and first 3 secondary roles are required to be filled in by 
 **[[Software libraries|Roles#software-libraries]]** | [Luca Zanussi]
 **[[Integration tools|Roles#integration-tools]]** | [Luca Zanussi]
 **[[Server side functionalities|Roles#server-side-functionalities]]** | [Luca Zanussi]
-**[[Native code (JNI/C++) ref.|Roles#native-code-ref]]** | [Luca DeFilippi], [Luca Zanussi]
+**[[Native code (JNI/C++) ref.|Roles#native-code-ref]]** | [Luca DeFilippi], _[Luca Zanussi]_
 **[[JavaScript ref.|Roles#javascript-ref]]** | [Luca Zanussi]
 [[User Stories & UML|Roles#user-stories--uml]] | [Luca DeFilippi]
-[[Repository & Team Services|Roles#repository--team-services]] | [Luca DeFilippi], [Luca Zanussi]
+[[Repository & Team Services|Roles#repository--team-services]] | [Luca Zanussi], _[Luca DeFilippi]_
 [[Documentation|Roles#documentation]] | [Vittorio Ferrari]
 [[Licenses|Roles#licenses]] | [Vittorio Ferrari]
 [[Web interface|Roles#web-interface]] | [Luca Zanussi]
@@ -25,8 +25,7 @@ The first 3 primary and first 3 secondary roles are required to be filled in by 
 [[Database ref.|Roles#database-ref]] | [Luca DeFilippi], [Vittorio Ferrari]
 
 **The following roles are defined in the [draft][proj_rules] but not applicable in this scope:**
-- Open Source refactoring and integration (primary)  
-  <sup>Responsabile dell'Integrazione, e del Refactoring, di eventuale Software Open Source</sup>
+- [[Open Source refactoring and integration|Roles#Open-Source-refactoring-and-integration]]
 <br><br>
 
 > _Roles are not settled in any way, to propose changes or to add or remove yourself in a role, take a look at [[Where do I post questions?|Where-do-I-post-questions?]], send us an email or change the page yourself._
@@ -57,6 +56,10 @@ Applies standards to code; also does research about Design Patterns and distribu
 #### Software testing
 <sup><i>Described as: "Responsabile delle procedure di Testing automatico dei Componenti"</i></sup><br>
 Increases code coverage by creating and deploying unit, integration and system tests.
+
+#### Open Source refactoring and integration
+<sup><i>Described as: "Responsabile dell'Integrazione, e del Refactoring, di eventuale Software Open Source"</i></sup><br>
+While rewriting an Open Source library, this is a relevant task that ensures that good programming principles are applied during refactoring.
 
 #### Network protocols
 <sup><i>Described as: "Responsabile del codice Sorgente per la Gestione dei Protocolli di Rete"</i></sup><br>
