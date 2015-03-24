@@ -21,7 +21,7 @@ The first 3 primary and first 3 secondary roles are required to be filled in by 
 [[Documentation|Roles#documentation]] | [Vittorio Ferrari]
 [[Licenses|Roles#licenses]] | [Vittorio Ferrari]
 [[Web interface|Roles#web-interface]] | [Luca Zanussi]
-[[Mobile platforms|Roles#mobile-platforms]] | [Marco Villagomez], Frank... sorry, can't remember :smiley:
+[[Mobile platforms|Roles#mobile-platforms]] | [Marco Villagomez], :sparkles:*Frankie*:sparkles:
 [[Database ref.|Roles#database-ref]] | [Luca DeFilippi], [Vittorio Ferrari]
 
 **The following roles are defined in the [draft][proj_rules] but not applicable in this scope:**
@@ -30,8 +30,6 @@ The first 3 primary and first 3 secondary roles are required to be filled in by 
 <br><br>
 
 > _Roles are not settled in any way, to propose changes or to add or remove yourself in a role, take a look at [[Where do I post questions?|Where-do-I-post-questions?]], send us an email or change the page yourself._
-
-
 
 ## Points?
 **Each student** can get as much as 19 points from the [on-site customer][prof]:
@@ -49,11 +47,12 @@ Here we have a list of all the available roles, describing ~~in detail~~ what is
 
 #### Components analyst
 <sup><i>Described as: "Analista dei Componenti"</i></sup><br>
-Has this something to do with loose coupling and high cohesion?
+Measures cohesion, dependencies, smell codes and SOLID principles in order to determine the quality of software components.
 
 #### Standards and Design Patterns
 <sup><i>Described as: "Responsabile degli Standard e dei Design Pattern"</i></sup><br>
 Checks code quality by suggesting and applying different design patterns.
+Applies standards to code; also does research about Design Patterns and distributes knowledge with the team.
 
 #### Software testing
 <sup><i>Described as: "Responsabile delle procedure di Testing automatico dei Componenti"</i></sup><br>
