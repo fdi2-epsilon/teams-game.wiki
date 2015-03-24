@@ -7,13 +7,13 @@ The first 3 primary and first 3 secondary roles are required to be filled in by 
 
  Role | Assignee(s)
 :----:| -----------
-**[[Components analyst|Roles#components-analyst]]** | _Unassigned_
+**[[Components analyst|Roles#components-analyst]]** | [Vittorio Ferrari]
 **[[Standards and DPs|Roles#standards-and-design-patterns]]** | _Unassigned_
 **[[Software testing|Roles#software-testing]]** | _Unassigned_
 **[[Network protocols|Roles#network-protocols]]** | [Luca DeFilippi]
 **[[Software libraries|Roles#software-libraries]]** | [Luca Zanussi]
 **[[Integration tools|Roles#integration-tools]]** | [Luca Zanussi]
-**[[Server side functionalities|Roles#server-side-functionalities]]** | _Unassigned_
+**[[Server side functionalities|Roles#server-side-functionalities]]** | [Luca Zanussi]
 **[[Native code (JNI/C++) ref.|Roles#native-code-ref]]** | [Luca DeFilippi], [Luca Zanussi]
 **[[JavaScript ref.|Roles#javascript-ref]]** | [Luca Zanussi]
 [[User Stories & UML|Roles#user-stories--uml]] | [Luca DeFilippi]
