@@ -1,9 +1,16 @@
 _Sprints_ are described by our [stakeholder][prof] as a 20-hours unit of work for students while developing a project in team.
 
 ### Sprint #1
-- [x] Take coffee
-- [x] Bake bread
-- [ ] Write Sprint #1 description
+- [x] *Hugs and handshakes...*;
+- [ ] Make a common format to bundle puzzles *<sub>(I was thinking something on the lines of HTML inside ZIP, like JARs / WARs / EPUBs / ...)</sub>*;
+- [ ] Create a desktop JavaFX application capable of displaying a list of puzzles;
+- [ ] Make a simple Android app with the same functionalities of the desktop application.
+
+### Sprint #2
+> **Note**: objectives here can change depending on results obtained after Sprint #1
+
+- [ ] Allow people to also play in teams in order to resolve a puzzle, this involves creating a dedicated server.
+- [ ] Provide server functionality to 'serve' HTTP requests, providing a web interface to view the progress of the user / team.
 
 ***
 
