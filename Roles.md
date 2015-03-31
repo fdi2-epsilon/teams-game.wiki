@@ -13,7 +13,7 @@ The first 3 primary and first 3 secondary roles are required to be filled in by 
 **[[Network protocols|Roles#network-protocols]]** | [Luca DeFilippi]
 **[[Software libraries|Roles#software-libraries]]** |
 **[[Integration tools|Roles#integration-tools]]** | 
-**[[Server side functionalities|Roles#server-side-functionalities]]** | [Luca Zanussi]
+**[[Server side functionalities|Roles#server-side-functionalities]]** |
 **[[Native code (JNI/C++) ref.|Roles#native-code-ref]]** | 
 **[[JavaScript ref.|Roles#javascript-ref]]** | 
 [[User Stories & UML|Roles#user-stories--uml]] |[Luca Defilippi]
