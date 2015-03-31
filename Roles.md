@@ -14,7 +14,7 @@ The first 3 primary and first 3 secondary roles are required to be filled in by 
 **[[JavaScript ref.|Roles#javascript-ref]]** & [[Web interface|Roles#web-interface]] | [Luca Zanussi]
 [[User Stories & UML|Roles#user-stories--uml]] |[Luca Defilippi]
 [[Documentation|Roles#documentation]] | [Vittorio Ferrari]
-[[Mobile platforms|Roles#mobile-platforms]] | [Marco Villagomez], :sparkles:*Frankie*:sparkles:
+[[Mobile platforms|Roles#mobile-platforms]] | [Marco Villagomez], [Franck Kamdem]
 
 **The following roles are defined in the [draft][proj_rules] but not applicable in this scope:**
 
@@ -130,5 +130,6 @@ The one who should stay at home and communicating with us via Skype with a pink 
 
 [Luca DeFilippi]:https://github.com/lucad93
 [Luca Zanussi]:https://github.com/lczx
+[Franck Kamdem]:https://github.com/franckneymar
 [Marco Villagomez]:https://github.com/donmarcolino
 [Vittorio Ferrari]:https://github.com/Vik28
