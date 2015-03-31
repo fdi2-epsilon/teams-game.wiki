@@ -7,7 +7,7 @@ The first 3 primary and first 3 secondary roles are required to be filled in by 
 
  Role | Assignee(s)
 :----:| -----------
-**[[Components analyst|Roles#components-analyst]]** | [Vittorio Ferrari ok]
+**[[Components analyst|Roles#components-analyst]]** | [Vittorio Ferrari]
 **[[Standards and DPs|Roles#standards-and-design-patterns]]** | _[Luca Zanussi]_
 **[[Software testing|Roles#software-testing]]** | [Marco Villagomez]
 **[[Network protocols|Roles#network-protocols]]** | [Luca DeFilippi]
@@ -16,13 +16,13 @@ The first 3 primary and first 3 secondary roles are required to be filled in by 
 **[[Server side functionalities|Roles#server-side-functionalities]]** | [Luca Zanussi]
 **[[Native code (JNI/C++) ref.|Roles#native-code-ref]]** | [Luca Zanussi]_
 **[[JavaScript ref.|Roles#javascript-ref]]** | [Luca Zanussi]
-[[User Stories & UML|Roles#user-stories--uml]] |[]
-[[Repository & Team Services|Roles#repository--team-services]] | [Luca Zanussi], _[Luca DeFilippi]_
+[[User Stories & UML|Roles#user-stories--uml]] |[Luca Defilippi]
+[[Repository & Team Services|Roles#repository--team-services]] | [Luca Zanussi]
 [[Documentation|Roles#documentation]] | [Vittorio Ferrari]
 [[Licenses|Roles#licenses]] | [Vittorio Ferrari]
 [[Web interface|Roles#web-interface]] | [Luca Zanussi]
 [[Mobile platforms|Roles#mobile-platforms]] | [Marco Villagomez], :sparkles:*Frankie*:sparkles:
-[[Database ref.|Roles#database-ref]] | [Luca DeFilippi], [Vittorio Ferrari]
+[[Database ref.|Roles#database-ref]] | 
 
 **The following roles are defined in the [draft][proj_rules] but not applicable in this scope:**
 - [[Open Source refactoring and integration|Roles#open-source-refactoring-and-integration]]
