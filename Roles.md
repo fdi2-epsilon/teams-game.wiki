@@ -11,21 +11,21 @@ The first 3 primary and first 3 secondary roles are required to be filled in by 
 **[[Standards and DPs|Roles#standards-and-design-patterns]]** | [Luca Zanussi]
 **[[Software testing|Roles#software-testing]]** | [Marco Villagomez]
 **[[Network protocols|Roles#network-protocols]]** | [Luca DeFilippi]
-**[[Software libraries|Roles#software-libraries]]** |
-**[[Integration tools|Roles#integration-tools]]** | 
-**[[Server side functionalities|Roles#server-side-functionalities]]** |
-**[[Native code (JNI/C++) ref.|Roles#native-code-ref]]** | 
-**[[JavaScript ref.|Roles#javascript-ref]]** | 
+**[[JavaScript ref.|Roles#javascript-ref]]** & [[Web interface|Roles#web-interface]] | [Luca Zanussi]
 [[User Stories & UML|Roles#user-stories--uml]] |[Luca Defilippi]
-[[Repository & Team Services|Roles#repository--team-services]] | [Luca Zanussi]
 [[Documentation|Roles#documentation]] | [Vittorio Ferrari]
-[[Licenses|Roles#licenses]] | [Vittorio Ferrari]
-[[Web interface|Roles#web-interface]] | [Luca Zanussi]
 [[Mobile platforms|Roles#mobile-platforms]] | [Marco Villagomez], :sparkles:*Frankie*:sparkles:
-[[Database ref.|Roles#database-ref]] | 
 
 **The following roles are defined in the [draft][proj_rules] but not applicable in this scope:**
+
+- **[[Software libraries|Roles#software-libraries]]**
+- **[[Integration tools|Roles#integration-tools]]**
+- **[[Native code (JNI/C++) ref.|Roles#native-code-ref]]**
+- **[[Server side functionalities|Roles#server-side-functionalities]]**
 - [[Open Source refactoring and integration|Roles#open-source-refactoring-and-integration]]
+- [[Database ref.|Roles#database-ref]]
+- [[Licenses|Roles#licenses]]
+- [[Repository & Team Services|Roles#repository--team-services]]
 <br><br>
 
 > _Roles are not settled in any way, to propose changes or to add or remove yourself in a role, take a look at [[Where do I post questions?|Where-do-I-post-questions?]], send us an email or change the page yourself._
