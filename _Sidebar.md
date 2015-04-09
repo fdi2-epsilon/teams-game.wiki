@@ -1,7 +1,7 @@
 ### Navigation
 - **[[Home|]]**
 - [[Team roles|Roles]]
-- [[Storie utente|User stories]]
+- [[User stories|Storie-utente]]
 - [[Sprint targets|Sprint-targets]]
 - [[Where do I post questions?|Where-do-I-post-questions?]]
 - Workflow
