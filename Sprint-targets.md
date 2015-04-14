@@ -1,6 +1,8 @@
 _Sprints_ are described by our [stakeholder][prof] as a 20-hours unit of work for students while developing a project in team.
 
 ### Sprint #1
+> **Endline**: 28 Apr. 2015
+
 - [x] *Hugs and handshakes...*;
 - [ ] Make a common format to bundle puzzles *<sub>(I was thinking something on the lines of HTML inside ZIP, like JARs / WARs / EPUBs / ...)</sub>*;
 - [ ] Create a desktop JavaFX application capable of displaying a list of puzzles;
