@@ -6,8 +6,8 @@ _Sprints_ are described by our [stakeholder][prof] as a 20-hours unit of work fo
 - [x] *Hugs and handshakes...*;
 - [x] Make a common format to bundle puzzles *<sub>(HTML bundle + meta)</sub>*;
 - [ ] Make a simple Android app with the same capable of showing and opening a list of puzzles from a bundle.
-[//]:#(Things omitted because people are lazy:)
-[//]:#(- Create a desktop JavaFX application capable of displaying a list of puzzles;)
+[//]: # (Things omitted because people are lazy:)
+[//]: # (- Create a desktop JavaFX application capable of displaying a list of puzzles;)
 
 ### Sprint #2
 > **Note**: objectives here can change depending on results obtained after Sprint #1
